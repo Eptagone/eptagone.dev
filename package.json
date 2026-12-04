@@ -12,25 +12,26 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "@astrojs/solid-js": "^7.1.5",
-    "astro": "^7.4.11",
-    "solid-js": "^1.9.19"
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/solid-js": "^8.0.0",
+    "@solidjs/web": "^2.0.4",
+    "astro": "^7.4.14",
+    "solid-js": "^2.0.4"
   },
   "devDependencies": {
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/google-publisher-tag": "^1.20261109.0",
-    "@types/node": "^26.6.6",
+    "@types/google-publisher-tag": "^1.20261109.1",
+    "@types/node": "^26.6.11",
     "eslint-plugin-tsdoc": "^0.5.4",
-    "lefthook": "^2.2.2",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "^7.0.2007",
+    "lefthook": "^2.2.4",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "prettier": "^3.10.1",
     "schema-dts": "^2.1.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
@@ -38,12 +39,12 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.18.0",
+      "version": "12.26.0",
       "onFail": "download"
     },
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.14.0",
       "onFail": "error"
     }
   }

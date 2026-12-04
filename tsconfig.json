@@ -5,6 +5,6 @@
     "paths": {
       "@/*": ["./src/*"]
     },
-    "jsxImportSource": "solid-js"
+    "jsxImportSource": "@solidjs/web"
   }
 }
